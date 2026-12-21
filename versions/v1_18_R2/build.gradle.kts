@@ -10,6 +10,7 @@ dependencies {
     compileOnly(project(":versions:v1_14_R1"))
 }
 
+apply(from = "$rootDir/gradle/respell-dev-bundle-floats.gradle.kts")
 
 tasks { // 3. configure tasks (like reObf automatically)
     assemble {
